@@ -92,7 +92,7 @@ export default function Header() {
 
             {/* Logo */}
             <Link to="/" className="navbar-brand" data-aos="fade-right">
-              <h1 className="text-uppercase text-primary">Royal Cars</h1>
+              <h1 className="text-uppercase text-primary fs-sm-">Royal Cars</h1>
             </Link>
 
             {/* Toggle */}
@@ -120,7 +120,7 @@ export default function Header() {
                 </Link>
 
                 <Link to="/viewVehicle" className="nav-item nav-link">
-                Vehicles
+                  Vehicles
                 </Link>
 
                 <Link to="/contact" className="nav-item nav-link">
@@ -131,7 +131,7 @@ export default function Header() {
                   user ? (
                     <>
                       <Link to="/trackBooking" className="nav-item nav-link">
-                      Bookings
+                        Bookings
                       </Link>
 
                       <button
